@@ -1,0 +1,19 @@
+export const claudeVariants = [
+  { name: "Haiku", role: "Für schnelle, einfache Aufgaben", explanation: "Auf kurze Wartezeiten und geringere Kosten ausgerichtet. Praktisch, wenn viele überschaubare Aufgaben anfallen.", example: "Formuliere diese Nachricht höflicher.", tradeoff: "Bei schwierigen, mehrstufigen Aufgaben kann eine leistungsfähigere Variante hilfreicher sein." },
+  { name: "Sonnet", role: "Für viele Aufgaben im Alltag", explanation: "Ein Mittelweg aus Leistungsfähigkeit, Geschwindigkeit und Kosten. Geeignet für Schreiben, Dokumente und Programmierung.", example: "Erkläre diesen Code und schlage eine verständliche Verbesserung vor.", tradeoff: "Kein automatischer Sieger: Die passende Version und die konkrete Aufgabe entscheiden." },
+  { name: "Opus", role: "Für anspruchsvolle Aufgaben", explanation: "Auf hohe Leistungsfähigkeit bei komplexen Aufgaben ausgerichtet, etwa anspruchsvoller Analyse oder Programmierung.", example: "Vergleiche zwei technische Lösungswege: Annahmen, Risiken und offene Fragen.", tradeoff: "Mehr Aufwand kann höhere Kosten und längere Wartezeit bedeuten. Auch Opus kann falsch antworten." },
+];
+
+export const variantTrainingSteps = [
+  { title: "Bauplan & Daten", icon: "data", text: "Das Team legt den Modellaufbau fest und bereitet große Datenmengen auf. Qualität, Vielfalt und erlaubte Nutzung sind wichtig.", visual: ["Texte & Code", "Daten prüfen", "Modellaufbau"], takeaway: "Varianten können sich im Aufbau, Umfang und Trainingsaufwand unterscheiden." },
+  { title: "Vortraining", icon: "train", text: "Das Modell sagt das nächste Token voraus. Die richtige Fortsetzung aus den Trainingsdaten zeigt den Fehler. Dieser Fehler verändert die Gewichte.", visual: ["Vorhersage", "Fehler messen", "Gewichte anpassen"], takeaway: "So entstehen Sprachmuster und Fähigkeiten – nicht durch Auswendiglernen einer fertigen Antwortliste." },
+  { title: "Zum Assistenten werden", icon: "feedback", text: "Beispielantworten und Feedback helfen, Anweisungen zu befolgen und hilfreicher zu antworten. Feedback kann von Menschen oder KI kommen.", visual: ["Gute Beispiele", "Antworten bewerten", "Weiter trainieren"], takeaway: "Die genaue Mischung aus Feintuning und anderen Verfahren unterscheidet sich je nach Anbieter." },
+  { title: "Varianten optimieren", icon: "variants", text: "Teams optimieren für Leistung, Tempo oder Kosten. Eine mögliche Methode ist Destillation: Ein kleineres Modell trainiert mit Ausgaben eines stärkeren Modells.", visual: ["Leistung", "Tempo", "Kosten"], takeaway: "Destillation ist ein allgemeines Verfahren – hier keine Behauptung über einzelne Claude-Varianten." },
+  { title: "Prüfen & veröffentlichen", icon: "check", text: "Tests prüfen Fähigkeiten, Grenzen und Sicherheit. Danach nutzt die Chat-App das Modell. Deine einzelne Frage trainiert seine Gewichte nicht sofort neu.", visual: ["Aufgaben testen", "Sicherheit prüfen", "Modell bereitstellen"], takeaway: "Gesprächskontext ist nicht Training. Ob Chats später fürs Training genutzt werden, hängt von den Datenregeln ab." },
+];
+
+export const modelChoiceCases = [
+  { task: "Eine kurze Nachricht höflicher schreiben", pick: "Haiku", reason: "Ein schneller, kostengünstiger Einstieg für eine überschaubare Aufgabe. Ergebnis trotzdem lesen." },
+  { task: "Code erklären und einen Text gemeinsam überarbeiten", pick: "Sonnet", reason: "Ein sinnvoller Mittelweg für vielseitige Aufgaben. Bei Problemen gezielt nachbessern." },
+  { task: "Eine schwierige technische Entscheidung mit vielen Bedingungen analysieren", pick: "Opus", reason: "Eine leistungsfähigere Variante kann bei komplexen Aufgaben helfen. Annahmen und Ergebnisse prüfen." },
+];

@@ -1,0 +1,7 @@
+# Third-party notices
+
+Mojora AI's original code and course material are all rights reserved. This does not relicense third-party software. Public viewing is permitted; no MIT license is asserted for Mojora's code or course.
+
+The UI includes scaffolded shadcn/ui-style component source. Preserve shadcn's copyright and MIT license: https://github.com/shadcn-ui/ui/blob/main/LICENSE.md (copy in licenses/SHADCN-UI-MIT.txt). The exact generator revision was not captured by the historical repository, so the license notice is included conservatively; the upstream source is identified for attribution.
+
+All npm dependency lock records and declared licenses are listed in THIRD_PARTY_DEPENDENCIES.json. The collected actual installed production package licenses/NOTICE texts are in licenses/NPM-PRODUCTION-LICENSES.txt; 18 installed packages omit a root license file from their tarball, and they are listed explicitly alongside upstream repository URLs (Victory vendor has nested third-party texts that are preserved). A platform-specific package and full compiled distribution require a complete dependency/license/asset review. No dependency bundle or compiled application is distributed in this source-only snapshot. Fonts are obtained through independently installed Fontsource packages; their original license texts are preserved in those packages and here when present. Source links to providers in the historical educational content do not imply endorsement.
