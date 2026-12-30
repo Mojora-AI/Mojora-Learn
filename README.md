@@ -1,5 +1,11 @@
 # Mojora Learn
 
+**[Lern-App direkt öffnen – Smartphone und Desktop](https://mojora-learn.decent-rice-8696.chatgpt.site)**
+
+[![QR-Code zur öffentlichen Mojora-Learn-App](docs/Mojora-Learn-QR.png)](https://mojora-learn.decent-rice-8696.chatgpt.site)
+
+Die App ist ohne Installation öffentlich erreichbar. Im Querformat sind die Präsentationsfolien besonders gut lesbar.
+
 Öffentliche interaktive Lehrdemo von Mojora AI, basierend auf der NextGen-Fassung aus Oktober 2026. Die historische Präsentation ist **nicht** das aktuelle vollständige Kursprogramm. Aktueller Workshop: https://mojora.ai/schulungen/mojora-ai-nextgen.
 
 Kontakt: [mojora.ai](https://mojora.ai) · [office@mojora.ai](mailto:office@mojora.ai) · +43 670 350 13 37.
