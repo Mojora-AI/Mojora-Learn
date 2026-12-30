@@ -1,0 +1,639 @@
+{
+  "scope": "Actual emitted browser bundle, plus font/CSS/build helper/re-export attribution. No full node_modules distribution.",
+  "packages": [
+    {
+      "name": "@fontsource/inter",
+      "version": "5.2.8",
+      "license": "OFL-1.1",
+      "scope": "font asset",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+        }
+      ]
+    },
+    {
+      "name": "@fontsource/playfair-display",
+      "version": "5.2.8",
+      "license": "OFL-1.1",
+      "scope": "font asset",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c052aafd2a71e90bcee6e69f475029d430a10d548c08ffcae350171f0e9668b1"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/primitive",
+      "version": "1.1.3",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-compose-refs",
+      "version": "1.1.2",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "authoritative upstream exact release commit",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/LICENSE",
+        "npm_metadata": "https://registry.npmjs.org/%40radix-ui%2Freact-compose-refs/1.1.2",
+        "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-context",
+      "version": "1.1.2",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "authoritative upstream exact release commit",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/LICENSE",
+        "npm_metadata": "https://registry.npmjs.org/%40radix-ui%2Freact-context/1.1.2",
+        "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.15",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-dismissable-layer",
+      "version": "1.1.11",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-focus-guards",
+      "version": "1.1.3",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-focus-scope",
+      "version": "1.1.7",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-id",
+      "version": "1.1.1",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "authoritative upstream exact release commit",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/LICENSE",
+        "npm_metadata": "https://registry.npmjs.org/%40radix-ui%2Freact-id/1.1.1",
+        "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-portal",
+      "version": "1.1.9",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-presence",
+      "version": "1.1.5",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-primitive",
+      "version": "2.1.3",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "version": "1.2.3",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "version": "1.2.4",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-use-callback-ref",
+      "version": "1.1.1",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "authoritative upstream exact release commit",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/LICENSE",
+        "npm_metadata": "https://registry.npmjs.org/%40radix-ui%2Freact-use-callback-ref/1.1.1",
+        "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-use-controllable-state",
+      "version": "1.2.2",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-use-escape-keydown",
+      "version": "1.1.1",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "authoritative upstream exact release commit",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/LICENSE",
+        "npm_metadata": "https://registry.npmjs.org/%40radix-ui%2Freact-use-escape-keydown/1.1.1",
+        "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "@radix-ui/react-use-layout-effect",
+      "version": "1.1.1",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "authoritative upstream exact release commit",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/LICENSE",
+        "npm_metadata": "https://registry.npmjs.org/%40radix-ui%2Freact-use-layout-effect/1.1.1",
+        "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ]
+    },
+    {
+      "name": "aria-hidden",
+      "version": "1.2.6",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+        }
+      ]
+    },
+    {
+      "name": "class-variance-authority",
+      "version": "0.7.1",
+      "license": "Apache-2.0",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0ccbf956cffc8dcf515809433cb5242ee67c94513d46e48c261d68d0880de406"
+        }
+      ]
+    },
+    {
+      "name": "clsx",
+      "version": "2.1.1",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "license",
+          "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
+        }
+      ]
+    },
+    {
+      "name": "framer-motion",
+      "version": "12.43.0",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "5ff46083b88563822b0560dd6221ab89d2f74bc97a52d4c97a75020fd62c6f32"
+        }
+      ]
+    },
+    {
+      "name": "get-nonce",
+      "version": "1.0.1",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "acf3b087b348d2f2e731b9d4131af185aad694c1204ce14a46909483fd42da05"
+        }
+      ]
+    },
+    {
+      "name": "lucide-react",
+      "version": "0.575.0",
+      "license": "ISC",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "668dcc52803480e0a026b31140a4cae668772663cd764e5991d252eef03f98db"
+        }
+      ]
+    },
+    {
+      "name": "motion",
+      "version": "12.40.0",
+      "license": "MIT",
+      "scope": "CSS / build helper / re-export, conservatively attributed",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+        }
+      ]
+    },
+    {
+      "name": "motion-dom",
+      "version": "12.43.0",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+        }
+      ]
+    },
+    {
+      "name": "motion-utils",
+      "version": "12.39.0",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+        }
+      ]
+    },
+    {
+      "name": "react",
+      "version": "19.2.5",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "name": "react-dom",
+      "version": "19.2.5",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "name": "react-remove-scroll",
+      "version": "2.7.2",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+        }
+      ]
+    },
+    {
+      "name": "react-remove-scroll-bar",
+      "version": "2.3.9",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84"
+        }
+      ]
+    },
+    {
+      "name": "react-style-singleton",
+      "version": "2.2.3",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+        }
+      ]
+    },
+    {
+      "name": "scheduler",
+      "version": "0.27.0",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "name": "tailwind-merge",
+      "version": "3.5.0",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "d4c70c7ce38cea8778f0aed3fc0bef0a9dbd27f13bd8b6773cbd6d37941971e5"
+        }
+      ]
+    },
+    {
+      "name": "tailwindcss",
+      "version": "4.2.4",
+      "license": "MIT",
+      "scope": "CSS / build helper / re-export, conservatively attributed",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+        }
+      ]
+    },
+    {
+      "name": "tslib",
+      "version": "2.9.1",
+      "license": "0BSD",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE.txt",
+          "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+        }
+      ]
+    },
+    {
+      "name": "tw-animate-css",
+      "version": "1.4.0",
+      "license": "MIT",
+      "scope": "CSS / build helper / re-export, conservatively attributed",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "039184dfa0a822397b3f45a435b5b1e538721587fbade96b9fa80f86cb354109"
+        }
+      ]
+    },
+    {
+      "name": "use-callback-ref",
+      "version": "1.3.3",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+        }
+      ]
+    },
+    {
+      "name": "use-sidecar",
+      "version": "1.1.3",
+      "license": "MIT",
+      "scope": "emitted JS runtime",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+        }
+      ]
+    },
+    {
+      "name": "vite",
+      "version": "8.0.16",
+      "license": "MIT",
+      "scope": "CSS / build helper / re-export, conservatively attributed",
+      "license_provenance": {
+        "source": "exact installed package matching locked version, npm integrity verified"
+      },
+      "notice_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "21d9391f0a581d83e5f4faceac10136ef6b90588ef10ef7fb681a228044cc562"
+        }
+      ]
+    }
+  ],
+  "shadcn_ui": "MIT; see THIRD_PARTY_LICENSES.txt"
+}
